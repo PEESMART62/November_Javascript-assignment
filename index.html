@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+// 2a.   At a restaurant, you order 1 soup for $10, 3 burgers for $8 each, and 1 ace cream for $5. 
+// //      Use JavaScript to calculate the cost of the order. = 39
+//     let aSoup = 10
+//     let aBurger = 8
+//     let anAceCream = 5
+//     let total = (aSoup + aBurger * 3 + anAceCream)
+//     console.log (total);
+
+// //2b.   You are at a restaurant with two friends making 3 in total and  make the same order as 2a.
+// //      Calculate how much each person pays. = 13
+//     let threePersonFee = 39
+//     console.log (threePersonFee / 3);
+
+// //2c.   Calculate the total cost of a toaster ($18.50) and 2 shirts ($7.50 each). = 41
+//     let toaster = 18.50
+//     let shirt = 7.50
+//     let total1 = (toaster + (shirt * 3))
+//     console.log (total1);
+
+// //2d.   Calculate a 10% tax for the total in exercise 2c. = 4.1
+//     let allTotal = 41
+//     console.log ((allTotal * 10) / 100)
+
+// //2e.   Calculate a 20% tax for total in 2c
+//     let twoCTotal = 41
+//     console.log ((twoCTotal * 20) / 100)
+
+// //CONCAT
+// let aSoup = 10
+//     let aBurger = 8
+//     let anAceCream = 5
+//     let total = (aSoup + aBurger * 3 + anAceCream)
+//     console.log (total);
+
+// // MAP
+
+// 1 Create an array of 10 numbers. Use the .map() method to return a new array where each 
+// number is doubled. 
+let num = [25, 45, 65, 82, 64, 46, 92, 10, 2, 5];
+let rank = num.map((x) => x * 2);
+    console.log(rank);
+
+
+// 2 Given an array of student scores: [45, 67, 89, 34, 90, 76, 54], use the .filter() method to return 
+// only scores greater than 60. 
+let arr = [45, 67, 89, 34, 90, 76, 54];
+let sort = arr.filter(x => x > 60);
+    console.log(sort);
+
+
+// 3 Use the .reduce() method on the same scores array to calculate the total sum of scores. 
+let ar = [45, 67, 89, 34, 90, 76, 54];
+let total = ar.reduce((sum, score) => sum + score, 0);
+    console.log(total);
+
+
+// 4 Create an array of fruits: ['apple', 'banana', 'mango', 'orange', 'pear']. Use the .slice() method to 
+// get only the first 3 fruits. 
+let fruits = ['apple', 'banana', 'mango', 'orange', 'pear'];
+    console.log(fruits.slice(0, 3));
+
+
+// 5 Use the .splice() method on the fruits array to remove 'mango' and insert 'grapes' instead. 
+let fruits1 = ['apple', 'banana', 'mango', 'orange', 'pear'];
+fruits1.splice(2, 1, "grapes");
+console.log(fruits1);
+
+
+
+// 6 Use the .find() method to get the first student score greater than 80 from the scores array. 
+let score1 = [45, 67, 89, 34, 90, 76, 54];
+let tot = score1.find(x => x > 80)
+console.log(tot);
+
+//7 Use the .forEach() method to print each fruit in uppercase. 
+ let fruits2 = ['apple', 'banana', 'mango', 'orange', 'pear'];
+ let fru = fruits.forEach(function(fruits2) {
+console.log(fruits2.toUpperCase());
+});
+
+
+
+// 8 Given an array of names: ['John', 'Jane', 'Mark', 'Mary'], use .includes() to check if 'Mark' exists 
+// in the array. 
+let names = ['John', 'Jane', 'Mark', 'Mary'];
+let nam = names.includes("Mark");
+console.log(nam);
+
+// 9 Use the .sort() method to sort the numbers array from smallest to largest. 
+let numbers = [21, 56, 12, 42, 22, 54];
+let numb = numbers.sort(function(a, b) {
+    return a - b});
+    console.log(numb);
+
+
+// 10 Combine two arrays ['red', 'blue'] and ['green', 'yellow'] using .concat(). 
+        let A = ['red', 'blue']; 
+        let B = ['green', 'yellow'];
+        let AB = A.concat(B);
+        console.log(AB);
+  
+
+
+
+        //Part A – If and Else 
+//1. Write a program that checks if a number is positive, negative, or zero. 
+let m = 10;
+
+if (m >= 1) {
+    console.log("Positive");
+} else if (m <= -1) {
+    console.log("Negative");
+} else {
+    console.log(0);
+};
+
+
+
+// 2. Ask the user for their age and: 
+// o If age is less than 18 → print "You are a minor." 
+// o If age is between 18 and 59 → print "You are an adult." 
+// o Otherwise → print "You are a senior citizen." 
+
+const age = 60; 
+
+if (age < 18) {
+console.log("You are a minor!");
+} else if (age < 60) {
+    console.log("You are an adult!");
+} else {
+    console.log("You are a senior citizen!");
+}
+
+//3. Create a program that checks whether a number is even or odd. 
+ const number = 11; 
+    
+if (number % 2 == 0) {
+console.log("even number");
+} else { 
+    console.log("odd number");
+}
+
+
+// Part B – If...Else If Ladder 
+// 4. Write a program that assigns a grade based on score: 
+// o 90–100 → “A” 
+// o 80–89 → “B” 
+// o 70–79 → “C” 
+// o 60–69 → “D” 
+// Below 60 → “F” 
+
+let score = 59;
+ if (score >= 90) {
+     console.log("A");
+ } else if (score >= 80) {
+     console.log("B");
+ }    else if (score >= 70) {
+     console.log("C");
+ } else if (score >= 60) {
+     console.log("D");
+ } else {
+     console.log("F");
+ }
+
+
+ // Part C – Switch Statement 
+// 5. Use a switch statement to print the day of the week based on a number (1–7). 
+// Example: 1 → Monday, 7 → Sunday.
+
+let dayNumber = 8;
+let dayName;
+
+switch (dayNumber) {
+    case 1:
+        dayName = "Monday";
+        break;
+
+        case 2:
+        dayName = "Tuesday";
+        break;
+
+        case 3:
+        dayName = "Wednesday";
+        break;
+
+        case 4:
+        dayName = "Thursday";
+        break;
+
+        case 5:
+        dayName = "Friday";
+        break;
+
+        case 6:
+        dayName = "Saturday";
+        break;
+
+        case 7:
+        dayName = "Sunday";
+        break;
+        default:
+            dayName = "Invalid day number!";
+}
+console.log(dayName);
+
+// 6. Create a program that takes a fruit name and prints: 
+// o "Apple is red" 
+// o "Banana is yellow" 
+// o "Orange is orange" 
+// o "Unknown fruit" if it’s not listed.
+let fruitName = "Orange";
+
+switch (fruitName) {
+    case "Apple":
+        console.log("Red");
+        break;
+    case "Banana":
+        console.log("Yellow");
+        break;
+    case "Orange":
+        console.log("Orange");
+        break;
+        default: 
+        console.log("Unknown fruit!");
+}
+
+// Part D – Ternary Operator 
+// 7. Use a ternary operator to check: 
+// o If a number is greater than 10 → print "Big number" 
+// o Else → print "Small number" 
+let digit = 10.5;
+let print = digit > 10 ? "Big number" : "Small number";
+console.log(print);
+
+// 8. Write a ternary that checks if a year is leap year or not. 
+// (Hint: leap year if divisible by 4 and not by 100, unless also divisible by 400) 
+let aYear = 366;
+let leap = aYear < 366 ? "Not a leap year" : "Leap year";
+console.log(leap);
+
+
+// Part E 
+// 9. Write a small ATM simulation: 
+// o If balance >= amount, print "Withdrawal successful!" 
+// o Else → "Insufficient funds!" 
+const balance = 100000;
+let amount = 100001; 
+let message = balance >= amount ? "Withdrawal Successful!" : "Insufficient funds!";
+console.log(message); 
+
+
+// 10. Use a switch to simulate traffic light behavior: 
+// • "red" → "Stop" 
+// • "yellow" → "Get ready" 
+// • "green" → "Go" 
+// • Default → "Invalid color" 
+let trafficLight = "Yellow";
+
+
+switch (trafficLight) {
+    case "Red":
+        console.log("Stop");
+        break;
+        case "Yellow":
+        console.log("Get Ready");
+        break;
+    case "Green":
+        console.log("Go");
+        break;
+        default:
+            console.log("Invalid color");
+}
+
+
+    </script>
+
+
+</body>
+</html>
